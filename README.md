@@ -3,6 +3,7 @@
 ### A Methodology for Collaborative Creation — Definition, Process, Foundational Principles, and Provenance Practice
 
 [![Paper PDF](https://img.shields.io/badge/Working%20Paper-PDF%20(v1.0.0)-b31b1b.svg)](paper/distributed_authorship.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142369.svg)](https://doi.org/10.5281/zenodo.25142369)
 [![License: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Oneiros Atlas](https://img.shields.io/badge/Demonstration-Oneiros%20Atlas-007ec6.svg)](https://doi.org/10.5281/zenodo.24988414)
 [![Oneiros Rosetta](https://img.shields.io/badge/Demonstration-Oneiros%20Rosetta-0ea5e9.svg)](https://doi.org/10.5281/zenodo.25105746)
@@ -70,8 +71,6 @@ distributed-authorship/
 
 ## Citation
 
-*(Update DOI field below immediately once Zenodo mints the Concept DOI for v1.0.0.)*
-
 ```bibtex
 @misc{tufano2026distributed_authorship,
   author       = {Tufano, Joseph B.},
@@ -80,6 +79,7 @@ distributed-authorship/
   month        = dec,
   publisher    = {Zenodo},
   version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25142369},
   url          = {https://github.com/THiiiRD-v1/distributed-authorship}
 }
 ```
