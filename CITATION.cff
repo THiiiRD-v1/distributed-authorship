@@ -3,6 +3,7 @@ message: "If you reference the Distributed Authorship methodology or provenance 
 title: "Distributed Authorship: A Methodology for Collaborative Creation"
 type: article
 version: "v1.0.0"
+doi: "10.5281/zenodo.25142369"
 authors:
   - family-names: "Tufano"
     given-names: "Joseph B."
