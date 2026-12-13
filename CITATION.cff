@@ -1,7 +1,6 @@
 cff-version: 1.2.0
 message: "If you reference the Distributed Authorship methodology or provenance framework, please cite it as below."
 title: "Distributed Authorship: A Methodology for Collaborative Creation"
-type: article
 version: "v1.0.0"
 doi: "10.5281/zenodo.25142369"
 authors:
