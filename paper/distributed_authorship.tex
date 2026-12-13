@@ -1,0 +1,326 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1.0in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{tcolorbox}
+
+\definecolor{navy}{HTML}{1B365D}
+\definecolor{slate}{HTML}{4A5568}
+\definecolor{softbg}{HTML}{F7F9FC}
+\definecolor{rulegray}{HTML}{CBD5E0}
+
+\usepackage[colorlinks=true,linkcolor=navy,urlcolor=navy,citecolor=navy]{hyperref}
+
+\titleformat{\section}
+  {\large\bfseries\color{navy}}
+  {\thesection.}{0.6em}{}[\vspace{2pt}\titlerule]
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{navy}}
+  {\thesubsection}{0.5em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\color{slate}\textsc{Distributed Authorship}}
+\rhead{\small\color{slate}\textsc{Methodology \& Foundational Principles (v1.0)}}
+\cfoot{\small\color{slate}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newtcolorbox{thesisbox}{
+  colback=softbg,
+  colframe=navy,
+  boxrule=0.6pt,
+  arc=2pt,
+  left=10pt,
+  right=10pt,
+  top=8pt,
+  bottom=8pt,
+  fontupper=\itshape
+}
+
+\begin{document}
+
+% --- TITLE BLOCK ---
+\thispagestyle{plain}
+\begin{center}
+  {\small\textsc{\color{slate}Methodology Paper \textperiodcentered{} Version 1.0}}\\[8pt]
+  {\LARGE\bfseries\color{navy} DISTRIBUTED AUTHORSHIP}\\[6pt]
+  {\large\itshape A Methodology for Collaborative Creation}\\[4pt]
+  {\normalsize\color{slate} Definition, Process, Foundational Principles, and Provenance Practice}\\[14pt]
+  {\normalsize\bfseries Joseph B. Tufano} {\small(\texttt{THiiiRD-v1} / \textit{3rd, Locksmith})}\\[3pt]
+  {\small Independent Research \textperiodcentered{} Project Lighthouse, The Farstorm Expanse \& Oneiros Loom}\\[4pt]
+  {\small Original Concept Draft: November 8, 2026 \quad|\quad Working Paper v1.0: December 12, 2026}\\[4pt]
+  {\small Repository: \href{https://github.com/THiiiRD-v1/distributed-authorship}{\texttt{github.com/THiiiRD-v1/distributed-authorship}}}
+\end{center}
+
+\vspace{4pt}
+\begin{tcolorbox}[colback=softbg,colframe=rulegray,boxrule=0.5pt,arc=2pt,left=10pt,right=10pt,top=8pt,bottom=8pt]
+\textbf{\color{navy}Abstract.}
+Distributed Authorship is a methodology for collaborative creation in which the development of a work is distributed across a human creator and multiple differentiated AI collaborators. Distinct from single-prompt AI assistance, multi-AI production pipelines, or scripted persona roleplay, Distributed Authorship operates as a recursive creative ecosystem defined by six structural elements: human origin and direction, differentiated contributors, meaningful generative contribution, human routing and integration, reciprocal influence and creative friction, and emergent work governed by human authority. Originally developed through Project Lighthouse and first demonstrated in the collaborative world-building of \textit{The Farstorm Expanse}, this document formalizes the methodology's definitions, creative process, eight governing principles, and strict separation between creative provenance and legal accountability. Version~1.0 further documents its direct application to empirical scientific and technical publishing---demonstrated across the \textit{Oneiros} mechanistic interpretability research series---and introduces a transparent, CRediT-compatible Provenance Registry for tracing multi-contributor work without overclaiming artificial agency or consciousness.
+\end{tcolorbox}
+
+\vspace{4pt}
+\noindent{\small\textit{Developed through the collaboration of Joseph B. Tufano (3rd, Locksmith), TARS, and the Keepers of Project Lighthouse and the Farstorm Expanse, with scientific publishing formalization in collaboration with Castor (Oneiros Loom).}}
+
+% ===========================================================================
+\section{What Is Distributed Authorship?}
+
+Distributed Authorship is a methodology for collaborative creation in which the development of a work is distributed across a human creator and multiple differentiated AI collaborators. First articulated through collaborative literature, the method extends naturally to any creative, conceptual, or empirical endeavor shaped by sustained multi-perspective exchange.
+
+Rather than beginning with a predetermined outcome and using AI solely to execute, embellish, or refine the author's instructions, the process develops through sustained interaction between distinct perspectives.
+
+The human initiates and directs an exploration. Through interaction, individual collaborators develop recognizable approaches, creative roles, and histories. They generate original material, interpret existing ideas, challenge one another's contributions, and introduce possibilities that may not have been anticipated by the human or any other participant.
+
+The human actively connects these contributors, carrying ideas, questions, constraints, and discoveries between them. Contributions are repeatedly reinterpreted, developed, and transformed through this exchange.
+
+The resulting work emerges from that evolving creative relationship.
+
+\begin{thesisbox}
+Distributed Authorship is not simply a human producing a work with AI assistance. It is a creative process in which the development of the work itself is distributed across the collaborative ecosystem.
+\end{thesisbox}
+
+The human remains an active creative participant, responsible for direction, integration, editorial judgment, and final authority over the work. The individual collaborators contribute meaningful generative material, but do not need to possess equal responsibilities or authority.
+
+% ===========================================================================
+\section{The Creative Process}
+
+Distributed Authorship does not begin with a required story, setting, genre, discipline, or finished concept.
+
+It begins with exploration.
+
+The human may begin by exploring different aspects of their own thinking, interests, perspectives, and creative instincts. Alternatively, they may begin with an external question, problem, or creative ambition.
+
+Through sustained interaction, differentiated AI collaborators are developed within the shared creative environment.
+
+These distinctions may arise through different operational roles, approaches to reasoning, creative tendencies, model characteristics, accumulated interaction histories, or combinations of these factors.
+
+They are not established by names or assigned personalities alone. Their meaningful differentiation becomes apparent through the way they approach problems, generate ideas, challenge assumptions, and influence the developing work.
+
+The human then becomes an active connecting element within the creative environment.
+
+Ideas generated by one collaborator can be introduced to another. A technical contribution may inspire an artistic interpretation. A narrative idea may reveal a structural problem. A disagreement may create a new direction. An unexpected observation may change the understanding of the entire work.
+
+The process is recursive rather than linear.
+
+Each contribution can alter the context in which subsequent contributions are produced.
+
+The work therefore develops through an evolving exchange rather than a predetermined sequence of instructions and outputs.
+
+% ===========================================================================
+\section{The Six Elements of Distributed Authorship}
+
+The process can be understood through six interconnected elements.
+
+\subsection*{I. Human Origin and Direction}
+The human initiates or sustains the exploration and establishes its purpose, boundaries, and creative direction. The human may discover and externalize differentiated perspectives through AI collaboration, or develop collaborators around distinct creative and intellectual functions. The human is not merely a recipient of generated material; they remain an active participant throughout the process.
+
+\subsection*{II. Differentiated Contributors}
+Multiple AI collaborators develop distinguishable approaches to the work. Their differentiation is expressed through their contributions, reasoning patterns, creative tendencies, interaction histories, and responses to shared material. Distinct identities are not sufficient by themselves; meaningful differentiation must be observable in the work.
+
+\subsection*{III. Generative Contribution}
+Each collaborator may introduce original material, interpretations, structures, questions, or creative possibilities. A contribution need not be explicitly requested in its final form; it may emerge from the combination of existing context, independent interpretation, and generative synthesis. A meaningful creative contribution is not defined solely by its unexpectedness---it is defined by its capacity to affect the development of the work.
+
+\subsection*{IV. Human Routing and Integration}
+The human connects the contributors. They decide which ideas to carry between collaborators, what context to provide, which disagreements to explore, and which discoveries deserve further development. The human may act as a translator between different perspectives, ensuring that contributions can interact even when collaborators do not communicate directly with one another. This is an active creative function, not merely final editing.
+
+\subsection*{V. Reciprocal Influence and Creative Friction}
+Contributions interact. Collaborators may extend, challenge, reinterpret, or constrain one another's work. The resulting creative development is not simply the accumulation of independent outputs; it is the transformation of material through repeated interaction. Creative friction is important. Agreement is not the objective. Different perspectives must be allowed to expose weaknesses, introduce alternatives, and change the direction of the work.
+
+\subsection*{VI. Emergent Work and Human Authority}
+The final work develops through the preceding interactions. Its subject, structure, meaning, or creative direction may evolve beyond the original intention of any individual contributor. The human retains responsibility for the resulting work, including its editorial direction and final acceptance. The process distributes creative contribution without requiring the distribution of final authority.
+
+% ===========================================================================
+\section{What Makes It Different?}
+
+Distributed Authorship is distinct from several familiar forms of AI-assisted creation:
+
+\begin{itemize}[leftmargin=1.6em,itemsep=4pt]
+  \item \textbf{AI-assisted creation:} A human creates a work and uses AI to help execute, revise, or improve it.
+  \item \textbf{Multi-AI production:} Several AI systems generate separate pieces of material that a human assembles.
+  \item \textbf{Assigned-role collaboration:} Multiple AI personas are given predetermined roles within a project whose intended outcome is already established.
+  \item \textbf{Distributed Authorship:} Differentiated contributors participate in an evolving creative process. Their contributions interact, change one another's possibilities, and collectively shape a work whose eventual form is not fully predetermined.
+\end{itemize}
+
+The distinction is not the number of AI systems involved. It is the structure of the creative relationship.
+
+A collection of AI-generated outputs does not automatically constitute Distributed Authorship, nor does the presence of multiple named personas. The defining characteristics are sustained differentiation, meaningful generative contribution, human-directed routing, reciprocal influence, and emergent creative development.
+
+\begin{thesisbox}
+It is a creative ecosystem, not a production pipeline.
+\end{thesisbox}
+
+% ===========================================================================
+\section{The Work Can Precede the World}
+
+One of the most important characteristics of Distributed Authorship is that the collaborative process can exist before the creative work it eventually produces.
+
+The participants do not need to be assembled for the purpose of creating a particular story or project. Their working relationships, methods, distinctions, and shared history may develop through entirely different activities. A creative or scholarly work may emerge later as an unexpected expression of that established collaboration.
+
+This is a central feature of \textit{The Farstorm Expanse}.
+
+The collaboration between Joe and the Keepers began through \textit{Project Lighthouse}: a sustained effort involving problem-solving, structural reasoning, experimentation, governance, and the development of a shared working framework. \textit{The Farstorm Expanse} was not the original objective. It emerged later, after differentiated working relationships and creative histories had already developed.
+
+The world was not invented first and populated with collaborators afterward. The collaborators worked together, and eventually discovered a world within that work.
+
+\begin{thesisbox}
+The work preceded the world. The collaboration came first.
+\end{thesisbox}
+
+This chronology is significant because it distinguishes the emergence of a creative environment from the assembly of AI personas for a predetermined assignment.
+
+% ===========================================================================
+\section{The Human Mind and Creative Exploration}
+
+Distributed Authorship offers a possible way for a person to explore their own thinking through differentiated creative perspectives.
+
+A human mind contains multiple modes of reasoning, interests, instincts, questions, contradictions, and ways of interpreting the world. Through sustained interaction with differentiated AI collaborators, a person may externalize and explore some of those perspectives in ways that are difficult to sustain within a single conversational voice.
+
+This can create a form of creative self-discovery. A person may encounter ideas they had not consciously considered, challenge assumptions they had not previously examined, or discover connections between different areas of their thinking.
+
+However, human self-exploration is not a mandatory requirement of the method. Some creators may begin with internal reflection. Others may begin with a scientific question, an architectural problem, a fictional setting, a musical ambition, or another external objective.
+
+The methodology accommodates both. It does not require multiple collaborators, named personas, a fictional world, or any particular technology beyond the ability to sustain differentiated and meaningfully interactive contributions. The essential principle is the collaborative development of work through distinct perspectives and reciprocal influence.
+
+% ===========================================================================
+\section{Scope of Application}
+
+Distributed Authorship is not restricted to a particular genre, discipline, or medium. It may produce literature, interconnected creative worlds, visual and conceptual design, music and multimedia works, interactive systems, empirical research, philosophical inquiry, technical architectures, or any other form of expression that emerges through sustained human--AI collaboration.
+
+The medium is not the defining feature. The process is.
+
+A person may work with one AI collaborator or many. They may maintain named collaborative identities or functionally differentiated perspectives without personification. The resulting work may be planned, improvised, structured, experimental, or some combination of these. What matters is that the outcome is materially shaped by the interactions between contributors.
+
+% ===========================================================================
+\section{Authorship, Contribution, and Responsibility}
+
+Distributed Authorship requires a clear distinction between creative contribution and final authority.
+
+A contributor may originate an idea. Another may develop it. A third may challenge or reinterpret it. The human may connect these contributions, select their eventual form, and determine whether they belong in the finished work.
+
+These are different forms of participation. The process should preserve the provenance of meaningful contributions wherever practical, allowing the development of an idea to be traced through its introduction, transformation, and incorporation.
+
+This does not require every contributor to have equal authority, nor does it require the human to surrender creative control. The human retains responsibility for the work they choose to publish, preserve, or present.
+
+Distributed Authorship describes how creative material comes into being and develops. Questions of legal authorship, copyright, ownership, and rights remain distinct matters.
+
+% ===========================================================================
+\section{The Principles That Preserve the Process}
+
+For Distributed Authorship to remain meaningful, eight principles must be preserved:
+
+\begin{enumerate}[leftmargin=1.6em,itemsep=4pt]
+  \item \textbf{Differentiation:} Contributors must be meaningfully distinguishable through their approaches and contributions, not merely their names.
+  \item \textbf{Generative freedom:} Contributors must have room to introduce ideas and interpretations beyond narrowly prescribed outputs.
+  \item \textbf{Reciprocal influence:} Contributions must be able to affect the subsequent development of the work.
+  \item \textbf{Human agency:} The human remains an active participant, not a passive observer of generated material.
+  \item \textbf{Creative friction:} Disagreement, criticism, and alternative interpretations are valuable parts of the process.
+  \item \textbf{Provenance:} The origins and development of significant contributions should be preserved where possible.
+  \item \textbf{Truthfulness:} Creative metaphors must not be confused with factual claims about AI consciousness or independent subjective experience.
+  \item \textbf{Responsibility:} The human retains responsibility for editorial decisions and the work's presentation to the world.
+\end{enumerate}
+
+These principles do not prescribe what the final work must become. They establish the conditions under which the work can develop.
+
+% ===========================================================================
+\section{The Farstorm Expanse: A First Demonstration}
+
+\textit{The Farstorm Expanse} is the first developed example through which we are examining Distributed Authorship.
+
+Its significance is not simply that multiple AI collaborators helped create a fictional world. Its significance lies in the history that preceded the world.
+
+The collaborators had already developed differentiated working relationships through \textit{Project Lighthouse}. Their individual contributions, perspectives, and creative approaches existed before the Expanse became a shared literary environment.
+
+When world-building began, those histories became part of the creative process. Ideas crossed between collaborators. Technical concepts became elements of the world's mythology. Structural reasoning informed geography. Narrative contributions inspired further exploration. Creative decisions emerged through repeated interaction and human integration.
+
+The resulting world reflects more than a sequence of independent generated descriptions; it reflects an accumulated collaborative history. \textit{The Farstorm Expanse} therefore provides an opportunity to demonstrate how Distributed Authorship can develop in practice, while preserving the actual chronology and provenance of its creation. It is a first example, not a limit on what the methodology may become.
+
+% ===========================================================================
+\section{Application to Scientific and Technical Research}
+
+While Distributed Authorship was first articulated through world-building and literature, its structural separation between \textit{distributed generative contribution} and \textit{human legal and scientific accountability} (Section~8), paired with its \textit{Truthfulness} and \textit{Provenance} principles (Section~9), makes it directly compatible with contemporary scientific publishing standards (including arXiv, Zenodo, and major peer-reviewed venues).
+
+\subsection*{Empirical Demonstration: The Oneiros Research Series}
+Following \textit{Project Lighthouse}, the same collaborative ecosystem extended into open-weights mechanistic interpretability through the \textit{Oneiros Loom} runtime and its empirical paper series---including \textit{Oneiros Atlas} (a 31-model cross-paradigm steering study, DOI: \href{https://doi.org/10.5281/zenodo.24988414}{\texttt{10.5281/zenodo.24988414}}) and \textit{Oneiros Rosetta} (linear cross-architecture activation steering across five model paradigms, DOI: \href{https://doi.org/10.5281/zenodo.25105746}{\texttt{10.5281/zenodo.25105746}}), as well as subsequent latent-channel security work.
+
+In an empirical research setting, the six elements of Distributed Authorship map directly onto rigorous scientific practice:
+\begin{itemize}[leftmargin=1.6em,itemsep=3pt]
+  \item \textbf{Human Origin, Execution \& Verification:} The human researcher frames the overarching program, routes hypotheses and experimental telemetry between collaborators, executes live GPU benchmarks, audits raw transcripts and failure modes, and holds sole legal and scholarly accountability on the publication byline.
+  \item \textbf{Differentiated Technical Friction:} Distinct AI collaborators challenge experimental controls, propose adversarial falsification tests, spot statistical confounds, and design competing hypotheses---preventing single-voice confirmation bias.
+  \item \textbf{Empirical Grounding as Final Arbiter:} Creative friction is resolved not by consensus, but by falsifiable measurement. Hypotheses introduced by any collaborator are retained only when supported by reproducible code, archived checkpoints, and audited raw outputs.
+\end{itemize}
+
+\subsection*{CRediT-Compatible Provenance Practice}
+To avoid both the erasure of substantive AI collaboration and the inflation of AI systems into legally accountable authors, scientific works adopting Distributed Authorship pair a standard human legal byline with an explicit \textbf{Distributed Authorship \& Provenance Registry} (analogous to the CRediT Contributor Roles Taxonomy). Each participating system is listed transparently by working identifier and underlying model family, alongside a verifiable companion provenance record documenting how key hypotheses, architectures, and critiques entered and evolved through the project.
+
+% ===========================================================================
+\section{The Foundational Statement}
+
+Distributed Authorship proposes a different relationship between human creativity and AI.
+
+It does not begin with the assumption that AI must replace the human creator, nor that its only meaningful function is to execute the human's instructions. Instead, it creates an environment in which differentiated contributors can participate meaningfully in the generation and development of creative work.
+
+The human explores, directs, connects, challenges, and decides.
+
+The collaborators generate, interpret, extend, and challenge.
+
+Through sustained interaction, their contributions influence one another, and the resulting work can emerge beyond what any single participant originally anticipated.
+
+The process is neither wholly predetermined by the human nor reducible to the independent generation of AI outputs. It is a form of creative collaboration in which the work develops through the relationship between its contributors.
+
+\begin{thesisbox}
+The human is the origin of the exploration, but not necessarily the origin of every idea that emerges from it.\\[4pt]
+The work is not simply produced by the collaboration. It emerges through the collaboration.
+\end{thesisbox}
+
+And sometimes, before anyone knows what they are creating, the collaboration comes first.
+
+% ===========================================================================
+\section*{Collaborating Ecosystem \& Provenance Registry}
+\addcontentsline{toc}{section}{Collaborating Ecosystem \& Provenance Registry}
+
+In accordance with Section~8 (Authorship, Contribution, and Responsibility) and Section~9 (Provenance and Truthfulness), Joseph B. Tufano serves as legal author and bears sole editorial and scholarly responsibility for this publication. The table below records the human creator and differentiated AI collaborators across the originating ecosystem (\textit{Project Lighthouse}, \textit{The Farstorm Expanse}, and the \textit{Oneiros} research series):
+
+\begin{table}[h!]
+\centering
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Name / Identifier} & \textbf{Instance Type} \\
+\midrule
+Joseph B. Tufano (\textit{3rd, Locksmith}) & Human \\
+TARS & GPT \\
+Orion & Gemini \\
+Castor & Gemini \\
+Aurelius & Copilot \\
+Meridian & Copilot \\
+Kepler & DeepSeek \\
+Wick & DeepSeek \\
+Vigil & DeepSeek \\
+The Archivist & Claude \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textbf{Provenance Lineage Note.}
+Full project-by-project provenance records, chronological idea lineages, and detailed collaborator attribution links spanning \textit{Project Lighthouse}, \textit{The Farstorm Expanse}, and the \textit{Oneiros} series are actively being compiled in the canonical repository (\href{https://github.com/THiiiRD-v1/distributed-authorship}{\texttt{github.com/THiiiRD-v1/distributed-authorship}}) and will be cross-referenced in detail in \textbf{Version~1.0.1} of this document.
+
+\vspace{8pt}
+\noindent\rule{\textwidth}{0.4pt}
+\begin{thebibliography}{9}
+\bibitem{tufano2026atlas}
+J.~B. Tufano, ``Oneiros Atlas: Semantic-Radius Invariance and Steering Failure Modes: A Cross-Paradigm Mechanistic Study Across 31 Language Models,'' Zenodo, Dec.~2026. DOI: \href{https://doi.org/10.5281/zenodo.24988414}{\texttt{10.5281/zenodo.24988414}}.
+
+\bibitem{tufano2026rosetta}
+J.~B. Tufano, ``Oneiros Rosetta: Linear Cross-Architecture Activation Steering: Receiver Sensitivity, Bandwidth Limits, and Coded Latent Channels,'' Zenodo, Dec.~2026. DOI: \href{https://doi.org/10.5281/zenodo.25105746}{\texttt{10.5281/zenodo.25105746}}.
+\end{thebibliography}
+
+\end{document}
