@@ -1,18 +1,12 @@
 cff-version: 1.2.0
-message: "If you reference the Distributed Authorship methodology or provenance framework, please cite it as below."
-title: "Distributed Authorship: A Methodology for Collaborative Creation"
-version: "v1.0.0"
+message: "If you use or reference this methodology or provenance schema, please cite it as below."
+title: "Distributed Authorship: A Formal Methodology and Provenance Standard for Human-Routed Multi-Model Creation and Scientific Research"
+version: "2.0.0"
+date-released: "2026-12-20"
 doi: "10.5281/zenodo.25142369"
+url: "https://github.com/THiiiRD-v1/distributed-authorship"
+license: "CC-BY-4.0"
 authors:
   - family-names: "Tufano"
     given-names: "Joseph B."
-date-released: "2026-12-12"
-repository-code: "https://github.com/THiiiRD-v1/distributed-authorship"
-url: "https://github.com/THiiiRD-v1/distributed-authorship"
-license: CC-BY-4.0
-keywords:
-  - distributed authorship
-  - human-AI collaboration
-  - provenance
-  - collaborative creation
-  - research methodology
+    alias: "THiiiRD-v1"
