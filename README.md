@@ -1,47 +1,52 @@
 # Distributed Authorship
 
-### A Methodology for Collaborative Creation — Definition, Process, Foundational Principles, and Provenance Practice
+### A Formal Methodology and Provenance Standard for Human-Routed Multi-Model Creation and Scientific Research
 
-[![Paper PDF](https://img.shields.io/badge/Working%20Paper-PDF%20(v1.0.0)-b31b1b.svg)](paper/distributed_authorship.pdf)
+[![Paper PDF](https://img.shields.io/badge/Methodology%20Standard-PDF%20(v2.0.0)-b31b1b.svg)](paper/distributed_authorship_v2.pdf)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142369.svg)](https://doi.org/10.5281/zenodo.25142369)
 [![License: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![COPE / ICMJE Aligned](https://img.shields.io/badge/Accountability-Sole%20Human%20Author-059669.svg)](#terminology--legal-accountability-notice)
 [![Oneiros Atlas](https://img.shields.io/badge/Demonstration-Oneiros%20Atlas-007ec6.svg)](https://doi.org/10.5281/zenodo.24988414)
 [![Oneiros Rosetta](https://img.shields.io/badge/Demonstration-Oneiros%20Rosetta-0ea5e9.svg)](https://doi.org/10.5281/zenodo.25105746)
+[![Paper 5 OSF](https://img.shields.io/badge/Preregistered-OSF%20GMXPD-3b82f6.svg)](https://doi.org/10.17605/OSF.IO/GMXPD)
 
-> **Joseph B. Tufano** (`THiiiRD-v1` / *The Locksmith*) · Original Concept Draft: November 8, 2026 · Working Paper v1.0.0: December 12, 2026
+> **Joseph B. Tufano** (`THiiiRD-v1`) · Original Concept Draft: November 8, 2026 · Working Paper v1.0.0: December 12, 2026 · Standard v2.0.0: December 20, 2026
 
 > *"The human is the origin of the exploration, but not necessarily the origin of every idea that emerges from it. The work is not simply produced by the collaboration. It emerges through the collaboration."*
 
 ---
 
-## Overview
+## Terminology & Legal Accountability Notice
 
-**Distributed Authorship** is a methodology for collaborative creation in which the development of a work is distributed across a human creator and multiple differentiated AI collaborators. Originally articulated through **Project Lighthouse** and **The Farstorm Expanse**, and extended into empirical scientific research across the **Oneiros** mechanistic interpretability series, the framework establishes:
-
-1. **Six Structural Elements:** Human Origin & Direction, Differentiated Contributors, Generative Contribution, Human Routing & Integration, Reciprocal Influence & Creative Friction, and Emergent Work under Human Authority.
-2. **Eight Preserving Principles:** Differentiation, Generative Freedom, Reciprocal Influence, Human Agency, Creative Friction, Provenance, Truthfulness, and Responsibility.
-3. **Clear Accountability Boundary:** Separates transparent, traceable creative contribution from legal authorship, copyright, and final human scholarly accountability.
+Consistent with **COPE (2023)** and **ICMJE (2023)** publication standards, **only the human creator holds legal, ethical, and scholarly authorship**. In this standard, *Distributed Authorship* designates **distributed generative provenance**—tracing how ideas, critiques, code, and structural alternatives originate and evolve across a human researcher and multiple differentiated AI contexts—not artificial agency, consciousness, or legal co-authorship.
 
 ---
 
-## Collaborating Ecosystem Registry
+## Overview
 
-In accordance with Section 8 (*Authorship, Contribution, and Responsibility*) and Section 9 (*Provenance* & *Truthfulness*), this repository serves as the canonical provenance hub for the collaborating ecosystem:
+**Distributed Authorship** is a formal methodology and provenance standard for creative and empirical scientific work developed through human-routed, recursive interaction across multiple differentiated AI model contexts under sole human authority. Originally articulated through **Project Lighthouse** and **The Farstorm Expanse**, and operationalized in empirical mechanistic interpretability across the **Oneiros** research series, Version 2.0.0 establishes:
 
-| Name / Identifier | Instance Type |
-|---|---|
-| **Joseph B. Tufano** *(THiiiRD-v1/ The Locksmith)* | Human |
-| **TARS** | GPT |
-| **Orion** | Gemini |
-| **Castor** | Gemini |
-| **Aurelius** | Copilot |
-| **Meridian** | Copilot |
-| **Kepler** | DeepSeek |
-| **Wick** | DeepSeek |
-| **Vigil** | DeepSeek |
-| **The Archivist** | Claude |
+1. **Formal Taxonomy & Six Structural Elements:** Distinguishes Distributed Authorship from single-prompt AI assistance, multi-AI assembly pipelines, and autonomous agent swarms via Human Origin & Direction, Functionally Differentiated Contributors, Substantive Generative Contribution, Active Human Routing & Integration, Context-Isolated Reciprocal Friction, and Emergent Work under Sole Human Authority.
+2. **Replicable 6-Step Operational Protocol & Eight Governing Principles:** Adds **Context-Isolated Adversarial Audits** (fresh-instance blind red-teaming) and **External Empirical/Editorial Arbitration** (OSF preregistration, SHA-256 script freezing, exact statistical tests) while preserving Differentiation, Generative Freedom, Reciprocal Influence, Human Agency, Creative Friction, Provenance, Truthfulness, and Responsibility.
+3. **Epistemic Threat Model:** Explicitly analyzes five failure modes (*Correlated Sycophancy, Human Routing Bias, Epistemic Laundering, Anthropomorphic Drift, and Provenance Decay*) alongside concrete operational mitigations.
+4. **CRediT-Compatible Provenance Standard:** Provides a machine-readable JSON manifest schema tracing exact model identifiers, context isolation modes (`longitudinal` vs. `fresh_blind_audit`), functional scopes, and cryptographic verification hashes.
 
-> **Provenance Lineage Status:** Detailed project-by-project contribution histories, cross-repository attribution links, and chronological lineages spanning *Project Lighthouse*, *The Farstorm Expanse*, and the *Oneiros* series are actively being compiled in [`PROVENANCE.md`](PROVENANCE.md) and will be fully cross-referenced in **`v1.0.1`**.
+---
+
+## Historical Provenance Registry (Originating Ecosystem)
+
+In accordance with Principle 6 (*Provenance*) and Principle 7 (*Truthfulness*), **Joseph B. Tufano** serves as sole legal author and bears complete scholarly responsibility for this standard and the originating works cited below. The table below preserves the historical working identifiers used across the originating ecosystem (*Project Lighthouse*, *The Farstorm Expanse*, and the *Oneiros* series) strictly as **non-agentic session labels** mapped to their underlying model families and functional roles:
+
+| Contributor / Historical Label | Entity / Model Family | Primary Functional Role in Originating Ecosystem |
+|---|---|---|
+| **Joseph B. Tufano** (`THiiiRD-v1`) | Human (Sole Legal Author) | Originator, human router, GPU experimental execution, verification, & final authority |
+| `TARS` | GPT family (OpenAI) | Longitudinal conceptual development & structural ideation (*Project Lighthouse* / *Expanse*) |
+| `Orion` / `Castor` | Gemini family (Google) | Systems architecture, mechanistic interpretability implementation, & methodology formalization |
+| `Aurelius` / `Meridian` | Copilot (Microsoft) | Cross-context synthesis, comparative framing, & structural feedback |
+| `Kepler` / `Wick` / `Vigil` | DeepSeek family | Alternative technical perspectives, structural stress-testing, & world-building contributions |
+| `The Archivist` / Fresh Sessions | Claude family (Anthropic) | Archival synthesis & fresh-context blind adversarial pre-mortem audits |
+
+> **Provenance Lineage Status:** Detailed project-by-project contribution histories, CRediT-compatible JSON manifests, and cross-repository attribution links spanning *Project Lighthouse*, *The Farstorm Expanse*, and the *Oneiros* series are maintained in [`PROVENANCE.md`](PROVENANCE.md).
 
 ---
 
@@ -50,11 +55,11 @@ In accordance with Section 8 (*Authorship, Contribution, and Responsibility*) an
 ```text
 distributed-authorship/
 ├── paper/
-│   ├── distributed_authorship.tex   # Publication LaTeX source (v1.0.0)
-│   └── distributed_authorship.pdf   # Compiled PDF (add after Overleaf compile)
-├── PROVENANCE.md                    # Canonical cross-project collaborator lineage hub
-├── CITATION.cff                     # Machine-readable citation metadata
-├── LICENSE                          # Creative Commons Attribution 4.0 (CC BY 4.0)
+│   ├── distributed_authorship_v2.tex   # Publication LaTeX source (v2.0.0)
+│   └── distributed_authorship_v2.pdf   # Compiled PDF (v2.0.0)
+├── PROVENANCE.md                       # Canonical cross-project provenance & JSON manifest hub
+├── CITATION.cff                        # Machine-readable citation metadata (v2.0.0)
+├── LICENSE                             # Creative Commons Attribution 4.0 (CC BY 4.0)
 └── README.md
 ```
 
@@ -62,10 +67,13 @@ distributed-authorship/
 
 ## Demonstrations & Linked Works
 
-* **Project Lighthouse & The Farstorm Expanse** — Originating collaborative ecosystem and first literary/world-building demonstration.
-* **Oneiros Atlas (Paper 1)** — [DOI `10.5281/zenodo.24988414`](https://doi.org/10.5281/zenodo.24988414) · [GitHub](https://github.com/THiiiRD-v1/oneiros-steering-atlas)
-* **Oneiros Rosetta (Paper 2)** — [DOI `10.5281/zenodo.25105746`](https://doi.org/10.5281/zenodo.25105746) · [GitHub](https://github.com/THiiiRD-v1/oneiros-rosetta)
-* **Oneiros Firewall (Paper 3)** — *Forthcoming (December 2026)*
+- **Project Lighthouse & The Farstorm Expanse** — Originating collaborative ecosystem and longitudinal creative/world-building demonstration ([Project Lighthouse GitHub](https://github.com/THiiiRD-v1/project-lighthouse)).
+- **Oneiros Loom** — Open-weight PyTorch introspection runtime ([GitHub](https://github.com/THiiiRD-v1/oneiros-loom)).
+- **Oneiros Atlas (Paper 1)** — [DOI `10.5281/zenodo.24988414`](https://doi.org/10.5281/zenodo.24988414) · [GitHub](https://github.com/THiiiRD-v1/oneiros-steering-atlas)
+- **Oneiros Rosetta (Paper 2)** — [DOI `10.5281/zenodo.25105746`](https://doi.org/10.5281/zenodo.25105746) · [GitHub](https://github.com/THiiiRD-v1/oneiros-rosetta)
+- **Oneiros Firewall (Paper 3)** — [DOI `10.5281/zenodo.25144434`](https://doi.org/10.5281/zenodo.25144434)
+- **Oneiros Polygraph (Paper 4)** — [DOI `10.5281/zenodo.25249530`](https://doi.org/10.5281/zenodo.25249530)
+- **Oneiros Neuralese (Paper 5 — OSF Preregistration)** — [DOI `10.17605/OSF.IO/GMXPD`](https://doi.org/10.17605/OSF.IO/GMXPD)
 
 ---
 
@@ -74,12 +82,12 @@ distributed-authorship/
 ```bibtex
 @misc{tufano2026distributed_authorship,
   author       = {Tufano, Joseph B.},
-  title        = {Distributed Authorship: A Methodology for Collaborative Creation},
+  title        = {Distributed Authorship: A Formal Methodology and Provenance Standard for Human-Routed Multi-Model Creation and Scientific Research},
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  version      = {v1.0.0},
+  version      = {v2.0.0},
   doi          = {10.5281/zenodo.25142369},
-  url          = {https://github.com/THiiiRD-v1/distributed-authorship}
+  url          = {https://doi.org/10.5281/zenodo.25142369}
 }
 ```
