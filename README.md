@@ -2,7 +2,7 @@
 
 ### A Formal Methodology and Provenance Standard for Human-Routed Multi-Model Creation and Scientific Research
 
-[![Paper PDF](https://img.shields.io/badge/Methodology%20Standard-PDF%20(v2.0.0)-b31b1b.svg)](paper/distributed_authorship_v2.pdf)
+[![Paper PDF](https://img.shields.io/badge/Methodology%20Standard-PDF%20(v2.0.0)-b31b1b.svg)](paper/distributed_authorship.pdf)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142369.svg)](https://doi.org/10.5281/zenodo.25142369)
 [![License: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![COPE / ICMJE Aligned](https://img.shields.io/badge/Accountability-Sole%20Human%20Author-059669.svg)](#terminology--legal-accountability-notice)
