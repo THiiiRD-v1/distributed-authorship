@@ -6,8 +6,10 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142369.svg)](https://doi.org/10.5281/zenodo.25142369)
 [![License: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![COPE / ICMJE Aligned](https://img.shields.io/badge/Accountability-Sole%20Human%20Author-059669.svg)](#terminology--legal-accountability-notice)
-[![Oneiros Atlas](https://img.shields.io/badge/Demonstration-Oneiros%20Atlas-007ec6.svg)](https://doi.org/10.5281/zenodo.24988414)
-[![Oneiros Rosetta](https://img.shields.io/badge/Demonstration-Oneiros%20Rosetta-0ea5e9.svg)](https://doi.org/10.5281/zenodo.25105746)
+[![Oneiros Atlas](https://img.shields.io/badge/Demonstration-Oneiros%20Atlas-7E22CE.svg)](https://doi.org/10.5281/zenodo.24988414)
+[![Oneiros Rosetta](https://img.shields.io/badge/Demonstration-Oneiros%20Rosetta-6B21A8.svg)](https://doi.org/10.5281/zenodo.25105746)
+[![Oneiros Firewall](https://img.shields.io/badge/Demonstration-Oneiros%20Firewall-581C87.svg)](https://doi.org/10.5281/zenodo.25144434)
+[![Oneiros Polygraph](https://img.shields.io/badge/Demonstration-Oneiros%20Polygraph-3B0764.svg)](https://doi.org/10.5281/zenodo.25249529)
 [![Paper 5 OSF](https://img.shields.io/badge/Preregistered-OSF%20GMXPD-3b82f6.svg)](https://doi.org/10.17605/OSF.IO/GMXPD)
 
 > **Joseph B. Tufano** (`THiiiRD-v1`) · Original Concept Draft: November 8, 2026 · Working Paper v1.0.0: December 12, 2026 · Standard v2.0.0: December 20, 2026
