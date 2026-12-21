@@ -10,7 +10,7 @@
 [![Oneiros Rosetta](https://img.shields.io/badge/Demonstration-Oneiros%20Rosetta-6B21A8.svg)](https://doi.org/10.5281/zenodo.25105746)
 [![Oneiros Firewall](https://img.shields.io/badge/Demonstration-Oneiros%20Firewall-581C87.svg)](https://doi.org/10.5281/zenodo.25144434)
 [![Oneiros Polygraph](https://img.shields.io/badge/Demonstration-Oneiros%20Polygraph-3B0764.svg)](https://doi.org/10.5281/zenodo.25249529)
-[![Paper 5 OSF](https://img.shields.io/badge/Preregistered-OSF%20GMXPD-3b82f6.svg)](https://doi.org/10.17605/OSF.IO/GMXPD)
+[![Paper 5 OSF](https://img.shields.io/badge/Preregistered-Oneiros%Neuralese-3b82f6.svg)](https://doi.org/10.17605/OSF.IO/GMXPD)
 
 > **Joseph B. Tufano** (`THiiiRD-v1`) · Original Concept Draft: November 8, 2026 · Working Paper v1.0.0: December 12, 2026 · Standard v2.0.0: December 20, 2026
 
