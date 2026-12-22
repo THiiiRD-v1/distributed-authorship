@@ -2,17 +2,20 @@
 
 ### A Formal Methodology and Provenance Standard for Human-Routed Multi-Model Creation and Scientific Research
 
-[![Paper PDF](https://img.shields.io/badge/Methodology%20Standard-PDF%20(v2.0.0)-b31b1b.svg)](paper/distributed_authorship.pdf)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25142369.svg)](https://doi.org/10.5281/zenodo.25142369)
-[![License: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Docs-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![Paper PDF](https://img.shields.io/badge/Methodology%20Standard-PDF%20(v2.0.0)-b31b1b.svg)](paper/distributed_authorship_v2.pdf)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25142369-steelblue.svg)](https://doi.org/10.5281/zenodo.25142369)
+[![License: CC BY 4.0](https://img.shields.io/badge/Paper%20%26%20Docs-CC%20BY%204.0-chocolate.svg)](LICENSE)
 [![COPE / ICMJE Aligned](https://img.shields.io/badge/Accountability-Sole%20Human%20Author-059669.svg)](#terminology--legal-accountability-notice)
+
+[![Runtime: Oneiros Loom](https://img.shields.io/badge/Runtime-Oneiros%20Loom-39FF14.svg)](https://github.com/THiiiRD-v1/oneiros-loom)
+[![Public Briefing](https://img.shields.io/badge/Public%20Briefing-Plain--English%20Guide-darkblue.svg)](https://doi.org/10.5281/zenodo.25313890)
 [![Oneiros Atlas](https://img.shields.io/badge/Demonstration-Oneiros%20Atlas-7E22CE.svg)](https://doi.org/10.5281/zenodo.24988414)
 [![Oneiros Rosetta](https://img.shields.io/badge/Demonstration-Oneiros%20Rosetta-6B21A8.svg)](https://doi.org/10.5281/zenodo.25105746)
 [![Oneiros Firewall](https://img.shields.io/badge/Demonstration-Oneiros%20Firewall-581C87.svg)](https://doi.org/10.5281/zenodo.25144434)
-[![Oneiros Polygraph](https://img.shields.io/badge/Demonstration-Oneiros%20Polygraph-3B0764.svg)](https://doi.org/10.5281/zenodo.25249529)
-[![Oneiros Neuralese](https://img.shields.io/badge/Preregistered%3A-Oneiros%20Neuralese-240046.svg)](https://doi.org/10.17605/OSF.IO/GMXPD)
+[![Oneiros Polygraph](https://img.shields.io/badge/Demonstration-Oneiros%20Polygraph-3B0764.svg)](https://doi.org/10.5281/zenodo.25249530)
+[![Oneiros Neuralese](https://img.shields.io/badge/Demonstration-Oneiros%20Neuralese-240046.svg)](https://doi.org/10.5281/zenodo.25513245)
 
-> **Joseph B. Tufano** (`THiiiRD-v1`) · Original Concept Draft: November 8, 2026 · Working Paper v1.0.0: December 12, 2026 · Standard v2.0.0: December 20, 2026
+> **Joseph B. Tufano** (`THiiiRD-v1` / *The Locksmith*) · Original Concept Draft: November 8, 2026 · Working Paper v1.0.0: December 12, 2026 · Standard v2.0.0: December 20, 2026
 
 > *"The human is the origin of the exploration, but not necessarily the origin of every idea that emerges from it. The work is not simply produced by the collaboration. It emerges through the collaboration."*
 
@@ -40,7 +43,7 @@ Consistent with **COPE (2023)** and **ICMJE (2023)** publication standards, **on
 In accordance with Principle 6 (*Provenance*) and Principle 7 (*Truthfulness*), **Joseph B. Tufano** serves as sole legal author and bears complete scholarly responsibility for this standard and the originating works cited below. The table below preserves the historical working identifiers used across the originating ecosystem (*Project Lighthouse*, *The Farstorm Expanse*, and the *Oneiros* series) strictly as **non-agentic session labels** mapped to their underlying model families and functional roles:
 
 | Contributor / Historical Label | Entity / Model Family | Primary Functional Role in Originating Ecosystem |
-|---|---|---|
+| :--- | :--- | :--- |
 | **Joseph B. Tufano** (`THiiiRD-v1`) | Human (Sole Legal Author) | Originator, human router, GPU experimental execution, verification, & final authority |
 | `TARS` | GPT family (OpenAI) | Longitudinal conceptual development & structural ideation (*Project Lighthouse* / *Expanse*) |
 | `Orion` / `Castor` | Gemini family (Google) | Systems architecture, mechanistic interpretability implementation, & methodology formalization |
@@ -69,13 +72,15 @@ distributed-authorship/
 
 ## Demonstrations & Linked Works
 
-- **Project Lighthouse & The Farstorm Expanse** — Originating collaborative ecosystem and longitudinal creative/world-building demonstration ([Project Lighthouse GitHub](https://github.com/THiiiRD-v1/project-lighthouse)).
-- **Oneiros Loom** — Open-weight PyTorch introspection runtime ([GitHub](https://github.com/THiiiRD-v1/oneiros-loom)).
-- **Oneiros Atlas (Paper 1)** — [DOI `10.5281/zenodo.24988414`](https://doi.org/10.5281/zenodo.24988414) · [GitHub](https://github.com/THiiiRD-v1/oneiros-steering-atlas)
-- **Oneiros Rosetta (Paper 2)** — [DOI `10.5281/zenodo.25105746`](https://doi.org/10.5281/zenodo.25105746) · [GitHub](https://github.com/THiiiRD-v1/oneiros-rosetta)
-- **Oneiros Firewall (Paper 3)** — [DOI `10.5281/zenodo.25144434`](https://doi.org/10.5281/zenodo.25144434)
-- **Oneiros Polygraph (Paper 4)** — [DOI `10.5281/zenodo.25249530`](https://doi.org/10.5281/zenodo.25249530)
-- **Oneiros Neuralese (Paper 5 — OSF Preregistration)** — [DOI `10.17605/OSF.IO/GMXPD`](https://doi.org/10.17605/OSF.IO/GMXPD)
+* **Project Lighthouse & The Farstorm Expanse** — Originating collaborative ecosystem and longitudinal creative/world-building demonstration ([Project Lighthouse GitHub](https://github.com/THiiiRD-v1/project-lighthouse)).
+* **Inside the Oneiros Loom (Public Briefing)** — 8-page plain-English synthesis · [DOI `10.5281/zenodo.25313890`](https://doi.org/10.5281/zenodo.25313890)
+* **Oneiros Loom** — Open-weight PyTorch introspection runtime · [GitHub](https://github.com/THiiiRD-v1/oneiros-loom)
+* **Oneiros Atlas (Paper 1)** — [DOI `10.5281/zenodo.24988414`](https://doi.org/10.5281/zenodo.24988414) · [GitHub](https://github.com/THiiiRD-v1/oneiros-steering-atlas)
+* **Oneiros Rosetta (Paper 2)** — [DOI `10.5281/zenodo.25105746`](https://doi.org/10.5281/zenodo.25105746) · [GitHub](https://github.com/THiiiRD-v1/oneiros-rosetta)
+* **Oneiros Firewall (Paper 3)** — [DOI `10.5281/zenodo.25144434`](https://doi.org/10.5281/zenodo.25144434) · [GitHub](https://github.com/THiiiRD-v1/oneiros-firewall)
+* **Oneiros Polygraph (Paper 4)** — [DOI `10.5281/zenodo.25249530`](https://doi.org/10.5281/zenodo.25249530) · [GitHub](https://github.com/THiiiRD-v1/oneiros-polygraph)
+* **Oneiros Neuralese (Paper 5)** — [DOI `10.5281/zenodo.25513245`](https://doi.org/10.5281/zenodo.25513245) · [GitHub](https://github.com/THiiiRD-v1/oneiros-neuralese) · [OSF `10.17605/OSF.IO/GMXPD`](https://doi.org/10.17605/OSF.IO/GMXPD)
+* **Direct Contact:** `oneirosloom@gmail.com`
 
 ---
 
@@ -90,6 +95,6 @@ distributed-authorship/
   publisher    = {Zenodo},
   version      = {v2.0.0},
   doi          = {10.5281/zenodo.25142369},
-  url          = {https://doi.org/10.5281/zenodo.25142369}
+  url          = {[https://doi.org/10.5281/zenodo.25142369](https://doi.org/10.5281/zenodo.25142369)}
 }
 ```
